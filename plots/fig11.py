@@ -299,7 +299,7 @@ def main() -> int:
         xlim=(CURVE_DB_MIN, CURVE_DB_MAX),
         ylim=(CURVE_DB_MIN, CURVE_DB_MAX),
         xlabel=r"sensor squeezing $s_S=-20\log_{10}\Delta_S$ (dB)",
-        ylabel=r"ansatz squeezing $s_A$ (dB)",
+        ylabel=r"Gaussian input squeezing $s_A$ (dB)",
         title="(b) Reduced $-$ reference",
     )
     gain_ax.set_aspect("equal", adjustable="box")

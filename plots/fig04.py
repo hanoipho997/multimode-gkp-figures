@@ -42,13 +42,13 @@ assert worst < 1e-9, worst
 blocks = [
     (
         "a",
-        "Strategy A: inherited local generators",
+        "Product input: inherited single-mode generators",
         ["L1", "L2", "L3"],
         [r"$\hat S_q^{1}$", r"$\hat S_q^{2}$", r"$\hat S_p^{3}$"],
     ),
     (
         "b",
-        "Strategy B: inherited collective generators",
+        "Entangled input: inherited multimode generators",
         ["E1", "E2", "E3"],
         [r"$Z_1Z_2^{-1}$", r"$Z_2Z_3^{-1}$", r"$X_1X_2X_3$"],
     ),
@@ -118,7 +118,7 @@ for b, (strategy, heading, probes, titles) in enumerate(blocks):
             ax.tick_params(labelleft=False)
     bb = first.get_position()
     fig.text(
-        0.090, bb.y1 + 0.075, f"({strategy}) {heading}", fontsize=9.5, fontweight="bold"
+        0.090, bb.y1 + 0.075, rf"$\mathbf{{({strategy})}}$ {heading}", fontsize=9.5
     )
 loss_handles = [
     Line2D([], [], color=c, marker=m, lw=1.1, ms=3.8, label=f"{int(100 * loss)}% loss")
