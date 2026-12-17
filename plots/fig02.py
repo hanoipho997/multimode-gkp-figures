@@ -157,10 +157,10 @@ def main():
         gax.set_ylim(6, 20)
         gax.set_title(f"({chr(98 + 2 * row)}) Lossless gain", loc="left")
 
-        gax.set_ylabel("Gaussian ansatz squeezing (dB)")
+        gax.set_ylabel("Gaussian input squeezing (dB)")
         cb = fig.colorbar(im, ax=gax, fraction=0.045, pad=0.025)
         cb.set_label("Reduced − reference (dB)", fontsize=10)
-    axes[1, 0].set_xlabel("Sensor = Gaussian ansatz squeezing (dB)")
+    axes[1, 0].set_xlabel("Sensor = Gaussian input squeezing (dB)")
     axes[1, 1].set_xlabel("Sensor squeezing (dB)")
     fig.legend(
         handles=legend[:2] + legend[-2:] + legend[2:5],
